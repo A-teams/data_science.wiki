@@ -1,5 +1,5 @@
 1. 1misc    
-3. 1signup sheet
+3. signup sheet
 
 
-2. 1total
+2. total
