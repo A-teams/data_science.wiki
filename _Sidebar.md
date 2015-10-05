@@ -1,2 +1,2 @@
-1misc    
-2signup sheet
+1. misc    
+2. signup sheet
